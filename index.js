@@ -39,3 +39,19 @@ console.log("===========================================");
   }
 })();
 console.log("===========================================");
+
+/**
+ * Aska Diliyan Perkasa
+ */
+
+import aska from "./tasks/aska/index.js";
+console.log("====================================");
+
+(function tasksAska() {
+  try {
+    const segitiga = aska.printSegitiga
+    console.log(segitiga);
+  } catch (error) {
+    console.log(error.message);
+  }
+});
