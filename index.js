@@ -69,4 +69,12 @@ console.log("====================================");
   } catch (error) {
     console.log(error.message);
   }
+
+  try {
+    const angka = [2, 4, 6, 7, 9];
+    const hasil = processNumbers(angka);
+    console.log("Hasil:", hasil);
+  } catch (error) {
+    console.log("Error:", error.message);
+  }
 });
