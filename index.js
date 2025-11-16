@@ -70,11 +70,25 @@ console.log("====================================");
     console.log(error.message);
   }
 
+ try {
+  fetchData(true);
+  // const result =  fetchData(true);
+  // console.log("TRY-CATCH SUCCESS:", result);
+} catch (error) {
+  console.log("TRY-CATCH ERROR:", error);
+}
+
+  // SUCCESS
   try {
-    const angka = [2, 4, 6, 7, 9];
-    const hasil = processNumbers(angka);
-    console.log("Hasil:", hasil);
+    getDataFromServer(true, processData);
   } catch (error) {
-    console.log("Error:", error.message);
+    console.log("ERROR saat memanggil fungsi:", error.message);
+  }
+
+  // FAILED
+  try {
+    getDataFromServer(false, processData);
+  } catch (error) {
+    console.log("ERROR saat memanggil fungsi:", error.message);
   }
 });
