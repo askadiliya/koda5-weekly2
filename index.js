@@ -49,8 +49,15 @@ console.log("====================================");
 
 (function tasksAska() {
   try {
-    const segitiga = aska.printSegitiga
+    const segitiga = aska.printSegitiga;
     console.log(segitiga);
+  } catch (error) {
+    console.log(error.message);
+  }
+
+  try {
+    const rentang = buatRentang(1, 5);
+    console.log(rentang);
   } catch (error) {
     console.log(error.message);
   }
